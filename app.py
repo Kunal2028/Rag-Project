@@ -16,6 +16,11 @@ from langchain_core.prompts import ChatPromptTemplate
 
 load_dotenv()
 
+# Check for MISTRAL_API_KEY
+if not os.getenv("MISTRAL_API_KEY"):
+    st.error("❌ Missing MISTRAL_API_KEY. Please set it in your environment variables or Streamlit secrets.")
+    st.stop()
+
 st.set_page_config(page_title="RAG Book Assistant")
 
 st.title("📚 RAG Book Assistant")
@@ -35,26 +40,29 @@ if uploaded_file:
     if st.button("Create Vector Database"):
 
         with st.spinner("Processing document..."):
+            try:
+                loader = PyPDFLoader(file_path)
+                docs = loader.load()
 
-            loader = PyPDFLoader(file_path)
-            docs = loader.load()
+                splitter = RecursiveCharacterTextSplitter(
+                    chunk_size=1000,
+                    chunk_overlap=200
+                )
 
-            splitter = RecursiveCharacterTextSplitter(
-                chunk_size=1000,
-                chunk_overlap=200
-            )
+                chunks = splitter.split_documents(docs)
 
-            chunks = splitter.split_documents(docs)
+                embeddings = MistralAIEmbeddings(model="mistral-embed")
 
-            embeddings = MistralAIEmbeddings(model="mistral-embed")
+                vectorstore = Chroma.from_documents(
+                    documents=chunks,
+                    embedding=embeddings,
+                    persist_directory="chroma_db"
+                )
 
-            vectorstore = Chroma.from_documents(
-                documents=chunks,
-                embedding=embeddings,
-                persist_directory="chroma_db"
-            )
-
-        st.success("Vector database created!")
+                st.success("✅ Vector database created successfully!")
+            except Exception as e:
+                st.error(f"❌ Error creating vector database: {str(e)}")
+                st.info("Make sure your MISTRAL_API_KEY is valid and has access to the embeddings API.")
 
 
 
