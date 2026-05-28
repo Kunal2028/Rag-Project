@@ -1,0 +1,100 @@
+1. Learning AI is not easy.
+2. Every beginner feels confused.
+3. Even experts were once beginners.
+4. Programming requires patience.
+5. Debugging teaches real skills.
+6. Errors are part of growth.
+7. AI is changing the world.
+8. Curiosity is your biggest advantage.
+9. Small progress matters.
+10. Build projects consistently.
+11. Don’t just watch tutorials.
+12. Create things yourself.
+13. Real learning happens while building.
+14. Understanding beats memorizing.
+15. Consistency beats intensity.
+16. Start simple.
+17. Improve step by step.
+18. Learn Python properly.
+19. Understand APIs deeply.
+20. Learn how the internet works.
+21. Understand backend development.
+22. Learn databases carefully.
+23. Explore machine learning basics.
+24. Then move to LLMs.
+25. Learn embeddings.
+26. Understand vector databases.
+27. Study RAG systems.
+28. Learn prompt engineering.
+29. Understand AI agents.
+30. Build practical projects.
+31. Read documentation regularly.
+32. Search errors intelligently.
+33. Learn Git and GitHub.
+34. Keep your code clean.
+35. Name variables properly.
+36. Organize folders clearly.
+37. Learn environment variables.
+38. Never expose API keys.
+39. Practice debugging daily.
+40. Ask good questions.
+41. Learn from failures.
+42. Improve gradually.
+43. Avoid comparing yourself constantly.
+44. Focus on your own journey.
+45. Learn how models work.
+46. Understand tokens.
+47. Understand temperature.
+48. Learn inference concepts.
+49. Explore open-source AI.
+50. Experiment fearlessly.
+51. Read other people’s code.
+52. Build clone projects first.
+53. Then create original ideas.
+54. Learn deployment basics.
+55. Understand cloud platforms.
+56. Learn Docker slowly.
+57. Learn FastAPI.
+58. Learn Streamlit.
+59. Build full-stack AI apps.
+60. Improve UI design.
+61. Think like a product builder.
+62. Solve real problems.
+63. AI projects should be useful.
+64. Resume projects should look polished.
+65. Documentation matters.
+66. Write clean README files.
+67. Learn teamwork eventually.
+68. Communication matters too.
+69. Practice explaining concepts.
+70. Teaching improves understanding.
+71. Keep notes while learning.
+72. Revise old concepts.
+73. Avoid tutorial addiction.
+74. Don’t chase hype blindly.
+75. Fundamentals matter most.
+76. Learn how retrieval works.
+77. Understand chunking strategies.
+78. Explore reranking systems.
+79. Learn evaluation techniques.
+80. Build production-ready systems.
+81. Learn scalability slowly.
+82. Security matters in AI apps.
+83. Logging is important.
+84. Monitoring is important.
+85. Learn testing practices.
+86. Focus on quality.
+87. One great project beats ten incomplete ones.
+88. Finish what you start.
+89. Improve projects iteratively.
+90. Stay disciplined.
+91. Learn every day.
+92. Even thirty minutes matters.
+93. Keep building.
+94. Keep experimenting.
+95. Keep asking questions.
+96. Keep improving your thinking.
+97. AI rewards persistence.
+98. Your skills compound over time.
+99. Great developers are built slowly.
+100. Never stop learning.
