@@ -3,6 +3,7 @@ langchain-community
 langchain-core
 langchain-text-splitters
 langchain-mistralai
+langchain-chroma
 
 mistralai
 
@@ -18,6 +19,8 @@ python-dotenv
 tiktoken
 
 fastapi
+
+streamlit
 uvicorn
 
 streamlit
